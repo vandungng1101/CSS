@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div-1 {
+            width: 400px;
+            height: 400px;
+            background-color: greenyellow;
+            margin: 100px;
+            padding: 50px;
+            border: 20px solid brown;
+            /* mặc định là content-box */
+            /* Khi sử dụng border-box:
+            width và height đã bao gồm content + padding + border.
+
+            Nếu không sử dụng (mặc định là content-box):
+            width và height chỉ tính phần content,
+            padding và border được cộng thêm vào kích thước tổng thể.
+*/
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 
+    padding khoảng cách từ content đến border content. lấy từ border tính vào
+    border đường viền chứa content. Lấy từ viền border tính vào
+    margin khoảng cách ngoài so với phần tử chứa content-->
+    <div class="div-1">
+        Box Model
+    </div>
+    <!-- 
+    10px là 4 phía đều là 10px
+    10px 20px trên+dưới trái+phải
+    10px 20px 30px trên trái+phải+dưới
+    10px 20px 30px 40px trên trái dưới phải
+    Padding	        Margin	        Border
+    padding-top	    margin-top	    border-top
+    padding-right	margin-right	border-right
+    padding-bottom	margin-bottom	border-bottom
+    padding-left	margin-left	    border-left
+    
+    border	Tạo đường viền
+    border-width	Độ dày viền
+    border-style	Kiểu viền
+    border-color	Màu viền
+    border-radius	Bo tròn góc
+
+    Tạo cong viền dùng border-radius
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;-->
+</body>
+
+</html>

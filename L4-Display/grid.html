@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            padding: 20px;
+        }
+
+        .item {
+            background-color: orange;
+            border: 1px solid grey;
+            min-height: 50px;
+        }
+
+        .container {
+            display: grid;
+            /* Phân cột và chiều ngang */
+            /* grid-template-columns: 300px 200px 100px; */
+            /* Tạo 3 cột bằng nhau dùng fr fraction hoặc khác nhau đều được,
+             grid-template-columns: 1fr 1fr 1fr;
+            grid-template-columns: repeat(3, 1fr) lặp 3 lần
+            grid-template-columns: repeat(3, 1fr 2fr) lặp 3 lần 1fr và 2fr được 6 cột
+            có thể kết hợp vừa px và fr */
+           
+            /* Nếu chưa phân các hàng thì chiều dọc sẽ ăn theo content */
+            /* grid-template-rows: 300px 200px 100px; */
+
+            /* Các rows tạo tự động được set chiều dọc */
+            grid-auto-rows: 200px;
+            grid-auto-rows: minmax(60px, auto); 
+            /* Thấp nhất là 60px còn max ăn theo content */
+
+            grid-template-areas: 
+            "aa aa aa"
+            "cc bb bb"
+        }
+        .item5 {
+            /* Giống như gộp cột chiều ngang trên 1 row */
+            /* grid-column-start: 2;
+            grid-column-end: 4; */
+            /* viết tắt grid-column: 2/4 */
+
+            /* Giống như gộp hàng theo chiều dọc,
+            có thể gộp với các line nhiều hơn số line hiện có */
+            /* grid-row-start: 2;
+            grid-row-end: 4; */
+            /* Viết tắt grid-row:2/4 */
+
+            grid-area: aa;
+        }
+        .item4 {
+            grid-area: bb;
+        }
+
+        /*  */
+        .container2 {
+            /* Gap, row-gap, column-gap */
+            display: grid;
+            background-color: skyblue;
+            grid-template-areas:
+            "header header header"
+            "sidebar content content"
+            "sidebar comment comment"
+            "footer footer footer"
+        }
+
+        .div {
+            border: solid 1px black;
+        }
+
+        .header {
+            grid-area: header;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+        }
+
+        .content {
+            grid-area: content;
+        }
+        .comment {
+            grid-area: comment;
+        }
+        .footer {
+            grid-area: footer;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 
+    Grid container
+    Grid Track
+    Grid line
+    Grid Cell
+    Grid area phải luôn là hình chữ nhật or hình vuông
+    -->
+    <div class="container">
+        <div class="item1 item">item-1</div>
+        <div class="item2 item">item-2 Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis illo fugit qui
+            maiores, nulla beatae!</div>
+        <div class="item3 item">item-3</div>
+        <div class="item4 item">item-4</div>
+        <div class="item5 item">item-5</div>
+    </div>
+
+    <div class="container2">
+        <div class="header div">header</div>
+        <div class="sidebar div">sidebar</div>
+        <div class="content div">Content</div>
+        <div class="comment div">Comment</div>
+        <div class="footer div">Footer</div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <style>
+        * {
+            color: #373943;
+        }
+
+        .container-1 {
+            margin: 30px 10px 30px 10px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .container-1-1 {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            font-weight: bold;
+        }
+
+        .container-2 {
+            width: 100%;
+            background-color: #f7f5f4;
+            height: 350px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+
+        }
+
+        img {
+            filter: drop-shadow(-5px 10px 5px rgba(0, 0, 0, 0.5));
+            width: 300px;
+            border-radius: 0px;
+        }
+
+        .container-2-2-1 {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            gap: 20px;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 15px 40px;
+            background-color: #f17134;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .container-3 {
+            margin: 10px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+        }
+
+        .container-4 {
+            margin: 20px 0px 30px 0px;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-1">
+        <div class="logo">SHOPLOGO</div>
+        <div class="container-1-1">
+            <div>Shop</div>
+            <div>New Arrivals</div>
+            <div>About</div>
+            <div>Contact</div>
+        </div>
+        <div class="container-1-1">
+            <div class="con-1"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <div class="con-1"><i class="fa-regular fa-user"></i></div>
+            <div class="con-1"><i class="fa-solid fa-cart-shopping"></i></div>
+        </div>
+    </div>
+    <div class="container-2">
+        <!-- 
+        filter: drop-shadow(
+            5px    /* Bóng lệch sang phải */
+            10px   /* Bóng lệch xuống dưới */
+            8px    /* Độ nhòe của bóng */
+            rgba(0, 0, 0, 0.3) /* Màu và độ đậm */
+        );
+        -->
+        <div class="container-2-2">
+            <img src="../access/img/bag.png" alt="" style="margin-left: 150px;">
+        </div>
+        <div class="container-2-2 container-2-2-1">
+            <div style="font-size: 30px; font-weight: bold;">Style That Inspires</div>
+            <div>Discover the lastest trends & exclusive deals</div>
+            <div><button>Shop Now</button></div>
+        </div>
+        <div class="container-2-2">
+            <img src="../access/img/shose.png" alt="" style="margin-right: 150px; margin-top: 20px;">
+        </div>
+    </div>
+    <div class="container-3">
+        <div><i class="fa-regular fa-truck"></i> Free Shipping</div>
+        <div>|</div>
+        <div><i class="fa-solid fa-box-open"></i> Special Offers</div>
+        <div>|</div>
+        <div><i class="fa-solid fa-shield-halved"></i> Secure Checkout</div>
+    </div>
+    <div>
+        <hr style="border: none; height: 1px; background-color: #d8d6d6;">
+    </div>
+    <div style="font-size: 25px; font-weight: 900; text-align: center; margin-top: 30px;">
+        Featured Collections
+    </div>
+    <div class="container-4">
+        <div style="filter: none;box-shadow: 0 6px 5px 0 #999999;">
+            <!-- 
+            offset-x	Độ lệch bóng theo chiều ngang
+            offset-y	Độ lệch bóng theo chiều dọc
+            blur-radius	Độ nhòe của bóng
+            spread-radius	Độ lan rộng của bóng
+            color	Màu sắc bóng -->
+            <div>
+                <img src="../access/img/clothes.png" alt="" style="filter: none;">
+            </div>
+            <div style="font-weight: bold; text-align: center; background-color: white;">New Arrivals</div>
+        </div>
+        <div style="filter: none;box-shadow: 0 6px 5px 0 #999999;">
+            <div>
+                <img src="../access/img/watch.png" alt="" style="filter: none;">
+            </div>
+            <div style="font-weight: bold; text-align: center; background-color: white;">Best Sellers</div>
+        </div>
+        <div style="filter: none;box-shadow: 0 6px 5px 0 #999999;">
+            <div>
+                <div>
+                    <img src=" ../access/img/glasses.png" alt="" style="filter: none;">
+                </div>
+                <div style=" font-weight: bold; text-align: center; background-color: white;">Summer Essentinals</div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

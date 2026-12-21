@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #p1 {
+            font-size: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+            font-weight: bold;
+
+            /* thụt đầu dong */
+            text-indent: 50px;
+
+            /* letter-spacing – Khoảng cách giữa các ký tự */
+            letter-spacing: 5px;
+
+            /* word-spacing – Khoảng cách giữa các từ */
+            word-spacing: 10px;
+
+            /* line-height – Chiều cao dòng */
+            line-height: 1.5;
+            /* Chiều cao dòng bằng 1,5 lần cỡ chữ
+            20px	Chiều cao dòng cố định 20px */
+
+            text-shadow: 2px 2px 5px gray;
+            /* 
+            Thành phần	Ý nghĩa
+            offset-x	Độ lệch bóng theo chiều ngang
+            offset-y	Độ lệch bóng theo chiều dọc
+            blur-radius	Độ mờ của bóng
+            color	Màu bóng */
+
+            color: greenyellow;
+        }
+
+        #p2 {
+            color: #ee9d18;
+            /* Dùng extension eye droppẻ */
+        }
+
+        #p3 {
+            color: rgb(0, 255, 0);
+        }
+
+        #p4 {
+            text-align: center;
+            /* left	Căn trái
+            right	Căn phải
+            center	Căn giữa
+            justify	Căn đều hai bên
+            start	Căn theo hướng bắt đầu của văn bản
+            end	Căn theo hướng kết thúc của văn bản */
+            text-decoration: underline;
+            /* 
+            none	Không trang trí
+            underline	Gạch chân
+            overline	Gạch phía trên chữ
+            line-through	Gạch ngang chữ
+            underline overline	Gạch trên và dưới
+            */
+            text-transform: capitalize;
+            /* 
+            Giá trị	Ý nghĩa	Ví dụ
+            none	Giữ nguyên	Hello world
+            uppercase	Viết hoa tất cả	HELLO WORLD
+            lowercase	Viết thường tất cả	hello world
+            capitalize	Viết hoa chữ cái đầu mỗi từ	Hello World */
+        }
+
+        #p5 {
+            width: 100px;
+            height: 50px;
+            background-color: #ee9d18;
+            /* text-overflow – Xử lý chữ bị tràn */
+            white-space: nowrap;
+            /* nowrap Không cho văn bản xuống dòng. 
+            normal nguyên trạng
+            pre-wrap Giữ nguyên xuống dòng
+            */
+
+            /* overflow: hidden	Ẩn phần nội dung bị tràn. */
+            overflow: hidden;
+
+            /* Hiển thị dấu ... ở cuối đoạn chữ bị cắt. */
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+
+
+<body>
+    <div>
+        <p id="p1">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde, nemo.</p>
+        <p id="p2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde, nemo.</p>
+        <p id="p3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde, nemo.</p>
+        <p id="p4">Lorem ipsum dolor sit amet.</p>
+        <p id="p5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, deleniti! Ipsa ut maxime sed unde
+            eius labore impedit esse et.</p>    
+    </div>
+
+
+</body>
+
+</html>
