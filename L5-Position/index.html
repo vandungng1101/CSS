@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .relative {
+            width: 250px;
+            height: 100px;
+            background: lightgreen;
+            position: relative;
+            top: 20px;
+            left: 20px;
+        }
+
+
+        .absolute {
+            width: 150px;
+            height: 50px;
+            background: lightcoral;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        .fixed {
+            width: 150px;
+            height: 50px;
+            background: lightseagreen;
+            position: fixed;
+            top: 0;
+            right: 0;
+        }
+
+        .h-1500 {
+            height: 1500px;
+        }
+
+        .sticky {
+            width: 250px;
+            height: 80px;
+            background: lightsalmon;
+            position: sticky;
+            top: 0;
+            /* cuộn đến ngưỡng top =0 thì đứng yên */
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 
+    position là cách để làm cho các phần tử di chuyển tự do trong trang
+    Static: mặc định, giữ nguyên vị trí ban đầu và không dùng được left top bottom right
+    relative giữ nguyên vị trí ban đầu, dùng được left top bottom right
+    absolute không giữ nguyên vị trí ban đầu nữa, vị trí sẽ được tính tương đối với phần tử cha gần nhất có position khác static
+    Dùng được top left right bottom nếu không có phần tử cha phù hợp sẽ lấy body làm cha
+    -->
+    <div class="relative">
+        Relative Content 01
+    </div>
+
+
+    <hr>
+    <div class="relative">
+        Relative Content 02
+        <div class="absolute">
+            Absolute Content 01 (follow relative)
+        </div>
+    </div>
+    <div class="absolute">
+        Absolute Content 02 (follow body)
+    </div>
+    <hr>
+    <div class="fixed">
+        Fixed Content (follow viewport)
+    </div>
+    <div class="sticky">
+        Sticky Content
+    </div>
+    <div style="height: 1500px;">
+
+    </div>
+
+
+
+
+
+</body>
+
+</html>
